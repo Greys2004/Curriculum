@@ -4,6 +4,19 @@
 
   // Keys match visible Spanish text, with whitespace normalized. Names stay unchanged.
   const english = {
+    "Proyectos": "Projects",
+    "Perfil": "Profile",
+    "Tecnologías": "Technologies",
+    "Trayectoria": "Experience",
+    "Desarrollo aplicaciones web, móviles y experiencias de realidad aumentada.": "I build web and mobile applications and augmented reality experiences.",
+    "Ver proyecto": "View project",
+    "Ver todos los proyectos": "View all projects",
+    "Ver menos proyectos": "Show fewer projects",
+    "Desarrollo de software en entornos reales.": "Building software in real-world environments.",
+    "Ver mi formación": "View my education",
+    "La base académica de mi trabajo en tecnología.": "The academic foundation of my work in technology.",
+    "Navegación principal": "Main navigation",
+
     "Cómo abrir los filtros en TikTok": "How to open the filters on TikTok",
     "Código QR para escanear desde TikTok": "QR code to scan in TikTok",
     "Abre TikTok": "Open TikTok",

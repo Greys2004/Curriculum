@@ -28,6 +28,7 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/design.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: iPortfolio
@@ -68,24 +69,15 @@
         </div>
       </div>
 
-      <nav id="navbar" class="nav-menu navbar">
+      <nav id="navbar" class="nav-menu navbar" aria-label="Navegación principal">
         <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Inicio</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>Acerca de mi</span></a></li>
-          <li><a href="#skills" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Aptitudes</span></a>
-          </li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Mi
-                formación</span></a></li>
-          <li><a href="#experience" class="nav-link scrollto"><i class="bx bx-briefcase"></i>
-              <span>Experiencia</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Portafolio</span></a>
-          </li>
-          <li><a href="#certifications" class="nav-link scrollto"><i class="bi bi-patch-check-fill"></i>
-              <span>Certificaciones</span></a>
-          </li>
-          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-award"></i> <span>Habilidades</span></a>
-          </li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contacto</span></a></li>
+          <li><a href="#hero" class="nav-link scrollto active"><i class="bi bi-house" aria-hidden="true"></i><span>Inicio</span></a></li>
+          <li><a href="#portfolio" class="nav-link scrollto"><i class="bi bi-grid" aria-hidden="true"></i><span>Proyectos</span></a></li>
+          <li><a href="#about" class="nav-link scrollto"><i class="bi bi-person" aria-hidden="true"></i><span>Perfil</span></a></li>
+          <li><a href="#skills" class="nav-link scrollto"><i class="bi bi-code-slash" aria-hidden="true"></i><span>Tecnologías</span></a></li>
+          <li><a href="#experience" class="nav-link scrollto"><i class="bi bi-briefcase" aria-hidden="true"></i><span>Trayectoria</span></a></li>
+          <li><a href="#certifications" class="nav-link scrollto"><i class="bi bi-patch-check" aria-hidden="true"></i><span>Certificaciones</span></a></li>
+          <li><a href="#contact" class="nav-link scrollto"><i class="bi bi-chat-square-text" aria-hidden="true"></i><span>Contacto</span></a></li>
         </ul>
       </nav><!-- .nav-menu -->
     </div>
@@ -94,17 +86,56 @@
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container">
-      <div class="hero-badge-tag"><i class="bi bi-code-slash"></i> Software Engineer &amp; Full Stack Developer</div>
-      <h1>Greys Almanza</h1>
-      <p>Soy <span class="typed"
-          data-typed-items="Desarrolladora Full Stack Jr., Estudiante de Ing. de Software, Creadora de Aplicaciones Web y Móviles"></span>
-      </p>
+      <div class="hero-copy">
+        <div class="hero-badge-tag"><span class="status-pulse-dot"></span> Disponible para trabajar</div>
+        <p class="hero-intro">Software Engineer · Full Stack Developer</p>
+        <h1>Greys Almanza<span class="hero-name-dot" aria-hidden="true">.</span></h1>
+        <p class="hero-summary">Desarrollo aplicaciones web, móviles y experiencias de realidad aumentada.</p>
+        <p class="hero-role">Soy <span class="typed" data-typed-items="Desarrolladora Full Stack Jr., Estudiante de Ing. de Software, Creadora de Aplicaciones Web y Móviles">Desarrolladora Full Stack Jr.</span></p>
 
       <!-- Strategic Action Buttons -->
       <div class="hero-cta-group">
         <a href="#portfolio" class="btn-hero-primary scrollto"><i class="bi bi-code-slash"></i> Ver Proyectos</a>
         <a href="assets/pdf/cv.pdf" download="CV_Greys_Almanza.pdf" target="_blank" class="btn-hero-secondary"><i
             class="bi bi-file-earmark-pdf"></i> Descargar CV</a>
+      </div>
+
+      </div>
+      <div class="hero-studio" aria-hidden="true">
+        <div class="studio-orbit"></div>
+        <div class="studio-window">
+          <div class="studio-toolbar"><span></span><span></span><span></span><i class="bi bi-code-slash"></i></div>
+          <div class="studio-app">
+            <div class="studio-app-nav">
+              <i class="bi bi-grid"></i><i class="bi bi-folder2"></i><i class="bi bi-bar-chart"></i>
+            </div>
+            <div class="studio-app-content">
+              <div class="studio-app-heading"><span></span><i class="bi bi-person-circle"></i></div>
+              <div class="studio-app-cards">
+                <div><i class="bi bi-code-slash"></i><span></span></div>
+                <div><i class="bi bi-phone"></i><span></span></div>
+                <div><i class="bi bi-box"></i><span></span></div>
+              </div>
+              <div class="studio-app-chart">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="studio-app-lines"><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="studio-phone">
+          <span class="phone-speaker"></span>
+          <div class="studio-mobile-app">
+            <div class="studio-mobile-heading"><span></span><i class="bi bi-person-circle"></i></div>
+            <div class="studio-mobile-feature"><i class="bi bi-stars"></i><span></span></div>
+            <div class="studio-mobile-row"><i class="bi bi-check2"></i><span></span></div>
+            <div class="studio-mobile-row"><i class="bi bi-check2"></i><span></span></div>
+            <div class="studio-mobile-row"><i class="bi bi-check2"></i><span></span></div>
+            <div class="studio-mobile-tabs"><i class="bi bi-house"></i><i class="bi bi-grid"></i><i class="bi bi-person"></i></div>
+          </div>
+        </div>
+        <div class="studio-symbol studio-symbol-code"><i class="bi bi-braces"></i></div>
+        <div class="studio-symbol studio-symbol-ar"><i class="bi bi-box"></i></div>
       </div>
 
       <!-- Hero Stats Banner Strip -->
@@ -118,7 +149,7 @@
           <div class="hero-stat-label">Exp. Laboral</div>
         </div>
         <div class="hero-stat-card">
-          <div class="hero-stat-number">10+</div>
+          <div class="hero-stat-number">19</div>
           <div class="hero-stat-label">Proyectos</div>
         </div>
         <div class="hero-stat-card">
@@ -130,13 +161,476 @@
   </section><!-- End Hero -->
 
   <main id="main">
+        <section id="portfolio" class="portfolio section-bg py-5">
+          <div class="container">
+
+            <div class="section-title text-center mb-5">
+
+              <span class="section-symbol" aria-hidden="true"><i class="bi bi-grid"></i></span><h2>Portafolio</h2>
+              <p>Proyectos destacados de desarrollo de software</p>
+            </div>
+
+            <div class="portfolio-filter-nav mb-5">
+              <button type="button" class="portfolio-filter-btn active" onclick="filterPortfolio('all', this)"><span>Todos los Proyectos</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('fullstack', this)"><span>Full-Stack &amp; Web</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('mobile', this)"><span>Mobile Apps</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('cloud', this)"><span>Cloud &amp; IA</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('3d', this)"><span>VR &amp; 3D</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('ar', this)"><span>AR &amp; Realidad Mixta</span></button>
+            </div>
+
+            <div class="row g-4 justify-content-center" id="projectGrid">
+              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud fullstack">
+                <div class="card portfolio-card h-100 shadow-sm banner-nature">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">CLOUD AWS</div>
+                    <div class="banner-main">
+                      <span class="banner-title">NATURE APP</span>
+                      <span class="banner-subtitle">CLOUD &amp; AI DEVOPS</span>
+                      <i class="bi bi-cloud-check-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">NatureApp (Cloud &amp; AI)</h5>
+                    <p class="card-text flex-grow-1">Gestión de parques con IA, Docker y CI/CD en AWS.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <div class="d-flex gap-1">
+                        <a href="http://18.224.182.91/admin/trails" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver App</a>
+                        <a href="http://18.224.182.91:8080/swagger/index.html" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-file-earmark-code me-1" aria-hidden="true"></i> Swagger</a>
+                      </div>
+                      <div class="d-flex gap-1">
+                        <a href="https://github.com/Greys2004/NatureApp" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">Repo Front</a>
+                        <a href="https://github.com/Greys2004/NatureApi" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">Repo API</a>
+                      </div>
+                      <button onclick="openGallery('nature', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
+                <div class="card portfolio-card h-100 shadow-sm banner-store">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">FULLSTACK</div>
+                    <div class="banner-main">
+                      <span class="banner-title">STORE APP</span>
+                      <span class="banner-subtitle">ANGULAR &amp; .NET CORE</span>
+                      <i class="bi bi-cart-check-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Sistema de Gestión de Tiendas</h5>
+                    <p class="card-text flex-grow-1">Sistema de gestión para tiendas utilizando Angular y .NET.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <div class="d-flex gap-1">
+                        <a href="https://github.com/Greys2004/StoreApp" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">
+                          <i class="bx bxl-github"></i> Front
+                        </a>
+                        <a href="https://github.com/Greys2004/StoreAPI" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">
+                          <i class="bx bxl-github"></i> API
+                        </a>
+                      </div>
+                      <button onclick="openGallery('store', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-arcade">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">AR TRACKING</div>
+                    <div class="banner-main">
+                      <span class="banner-title">ARCADE AR</span>
+                      <span class="banner-subtitle">SEGUIMIENTO DE IMAGEN</span>
+                      <i class="bi bi-controller banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Arcade AR con Effect House</h5>
+                    <p class="card-text flex-grow-1">Escena de realidad aumentada con personajes arcade y seguimiento de imagen. Integra elementos 3D sobre un marcador físico mediante Effect House y Visual Scripting.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('arcade-ar', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack cloud">
+                <div class="card portfolio-card h-100 shadow-sm banner-urban">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">WEB</div>
+                    <div class="banner-main">
+                      <span class="banner-title">URBANOS</span>
+                      <span class="banner-subtitle">REPORTES CIUDADANOS</span>
+                      <i class="bi bi-buildings-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Reportes Urbanos</h5>
+                    <p class="card-text flex-grow-1">Plataforma para la gestión y reporte ciudadano de incidencias en
+                      infraestructura urbana.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <div class="d-flex gap-1">
+                        <a href="https://geo-map-gilt.vercel.app/" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver App</a>
+                        <a href="https://geo-map-gilt.vercel.app/api-docs/" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-file-earmark-code me-1" aria-hidden="true"></i> Swagger</a>
+                      </div>
+                      <div class="d-flex gap-1">
+                        <a href="https://github.com/Greys2004/GeoMap" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">
+                          <i class="bx bxl-github me-1"></i> Repositorio
+                        </a>
+                        <button onclick="openGallery('urbanos', this)"
+                          class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
+                <div class="card portfolio-card h-100 shadow-sm banner-recetario">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">COMPOSE</div>
+                    <div class="banner-main">
+                      <span class="banner-title">RECETARIO</span>
+                      <span class="banner-subtitle">JETPACK COMPOSE APP</span>
+                      <i class="bi bi-book-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">RecetarioApp</h5>
+                    <p class="card-text flex-grow-1">App Android con Jetpack Compose y Clean Architecture.</p>
+                    <div class="mt-auto pt-2 border-top d-flex gap-1">
+                      <a href="https://github.com/PeytonDenisse/RecetarioApp" target="_blank"
+                        class="btn portfolio-action btn-sm flex-fill">
+                        <i class="bx bxl-github me-1"></i> Código
+                      </a>
+                      <button onclick="openGallery('recetario', this)" class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
+                <div class="card portfolio-card h-100 shadow-sm banner-vet">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">FULLSTACK</div>
+                    <div class="banner-main">
+                      <span class="banner-title">VETCARE</span>
+                      <span class="banner-subtitle">GESTIÓN VETERINARIA</span>
+                      <i class="bi bi-heart-pulse-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">VetCare</h5>
+                    <p class="card-text flex-grow-1">Sistema de gestión para clínicas veterinarias, historial clínico de
+                      mascotas y agendamiento de citas.</p>
+                    <div class="mt-auto pt-2 border-top d-flex gap-1">
+                      <a href="https://github.com/semestre/vetCare" target="_blank"
+                        class="btn portfolio-action btn-sm flex-fill">
+                        <i class="bx bxl-github me-1"></i> Repositorio
+                      </a>
+                      <button onclick="openGallery('vetcare', this)" class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud">
+                <div class="card portfolio-card h-100 shadow-sm banner-pill-det">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">AI OPENCV</div>
+                    <div class="banner-main">
+                      <span class="banner-title">PASTILLAS</span>
+                      <span class="banner-subtitle">DETECCIÓN DE BLISTERS</span>
+                      <i class="bi bi-bounding-box-circles banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Detección de Pastillas</h5>
+                    <p class="card-text flex-grow-1">Detección de cavidades vacías mediante visión artificial en
+                      Streamlit.
+                    </p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <div class="d-flex gap-1">
+                        <a href="https://deteccion-pastillas-ny2bfvx3g8uqt9ta66ryut.streamlit.app/" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">
+                          Probar App
+                        </a>
+                        <a href="https://github.com/Greys2004/deteccion-pastillas" target="_blank"
+                          class="btn portfolio-action btn-sm flex-fill">
+                          Ver Código
+                        </a>
+                      </div>
+                      <button onclick="openGallery('pastillas', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar mobile">
+                <div class="card portfolio-card h-100 shadow-sm banner-unity">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">UNITY</div>
+                    <div class="banner-main">
+                      <span class="banner-title">UNITY AR</span>
+                      <span class="banner-subtitle">EXPERIENCIAS CON MARCADORES</span>
+                      <i class="bi bi-phone-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Aplicación AR con Unity</h5>
+                    <p class="card-text flex-grow-1">Experiencias móviles de realidad aumentada que muestran contenido multimedia y elementos 3D al reconocer imágenes.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('unity-ar', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-temple">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">MR</div>
+                    <div class="banner-main">
+                      <span class="banner-title">TEMPLO</span>
+                      <span class="banner-subtitle">REALIDAD MIXTA</span>
+                      <i class="bi bi-headset-vr banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Templo en Realidad Mixta</h5>
+                    <p class="card-text flex-grow-1">Exploración de un templo tridimensional integrado en el espacio físico mediante un visor de realidad mixta.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('templo-mr', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
+                <div class="card portfolio-card h-100 shadow-sm banner-django">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">BACKEND</div>
+                    <div class="banner-main">
+                      <span class="banner-title">DJANGO</span>
+                      <span class="banner-subtitle">PYTHON WEB APP</span>
+                      <i class="bx bxl-python banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Proyecto Django</h5>
+                    <p class="card-text flex-grow-1">Web App desarrollada con Python y Django.</p>
+                    <div class="mt-auto pt-2 border-top">
+                      <a href="https://github.com/Greys2004/Portafolio/tree/master/BackEnd" target="_blank"
+                        class="btn portfolio-action btn-sm w-100">
+                        <i class="bx bxl-github me-1"></i> Ver Código
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
+                <div class="card portfolio-card h-100 shadow-sm banner-maui">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">MOBILE</div>
+                    <div class="banner-main">
+                      <span class="banner-title">.NET MAUI</span>
+                      <span class="banner-subtitle">CROSS-PLATFORM APP</span>
+                      <i class="bi bi-phone-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Proyecto MAUI</h5>
+                    <p class="card-text flex-grow-1">App multiplataforma construida con .NET MAUI.</p>
+                    <div class="mt-auto pt-2 border-top">
+                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Maui" target="_blank"
+                        class="btn portfolio-action btn-sm w-100">
+                        <i class="bx bxl-github me-1"></i> Ver Código
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
+                <div class="card portfolio-card h-100 shadow-sm banner-kotlin">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">ANDROID</div>
+                    <div class="banner-main">
+                      <span class="banner-title">KOTLIN</span>
+                      <span class="banner-subtitle">NATIVE MOBILE APP</span>
+                      <i class="bi bi-android2 banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Proyecto Kotlin</h5>
+                    <p class="card-text flex-grow-1">App Android desarrollada nativamente con Kotlin.</p>
+                    <div class="mt-auto pt-2 border-top">
+                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Mobile" target="_blank"
+                        class="btn portfolio-action btn-sm w-100">
+                        <i class="bx bxl-github me-1"></i> Ver Código
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
+                <div class="card portfolio-card h-100 shadow-sm banner-web">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">FRONTEND</div>
+                    <div class="banner-main">
+                      <span class="banner-title">HTML &amp; CSS</span>
+                      <span class="banner-subtitle">RESPONSIVE WEB DESIGN</span>
+                      <i class="bi bi-code-slash banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Proyecto HTML/CSS</h5>
+                    <p class="card-text flex-grow-1">Página web responsiva desarrollada con HTML y CSS.</p>
+                    <div class="mt-auto pt-2 border-top">
+                      <a href="https://github.com/Greys2004/Portafolio/tree/master/DesarrolloWeb-practicas"
+                        target="_blank" class="btn portfolio-action btn-sm w-100">
+                        <i class="bx bxl-github me-1"></i> Ver Código
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-image-proc">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">VISION</div>
+                    <div class="banner-main">
+                      <span class="banner-title">IMÁGENES</span>
+                      <span class="banner-subtitle">PROCESAMIENTO PYTHON</span>
+                      <i class="bi bi-eye-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Procesamiento de Imágenes</h5>
+                    <p class="card-text flex-grow-1">Técnicas automáticas para analizar imágenes digitales en Python.
+                    </p>
+                    <div class="mt-auto pt-2 border-top">
+                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Python-ImageProcessing"
+                        target="_blank" class="btn portfolio-action btn-sm w-100">
+                        <i class="bx bxl-github me-1"></i> Ver Código
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-vr">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">VR &amp; 3D</div>
+                    <div class="banner-main">
+                      <span class="banner-title">REALIDAD VR</span>
+                      <span class="banner-subtitle">MODELADO 3D &amp; VR</span>
+                      <i class="bi bi-headset-vr banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Diseño en Realidad Virtual &amp; 3D</h5>
+                    <p class="card-text flex-grow-1">Modelado tridimensional y experiencias inmersivas interactuando con
+                      Autodesk Maya, Blender y entornos VR.</p>
+                    <div class="mt-auto pt-2 border-top d-flex gap-1">
+                      <button onclick="openGallery('vr', this)" class="btn portfolio-action btn-sm flex-fill"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-characters">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">AR</div>
+                    <div class="banner-main">
+                      <span class="banner-title">PERSONAJES</span>
+                      <span class="banner-subtitle">PERSONAJES EN TU ENTORNO</span>
+                      <i class="bi bi-person-bounding-box banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Personajes en Realidad Aumentada</h5>
+                    <p class="card-text flex-grow-1">Integración de personajes animados, como un superhéroe y un dragón, en un entorno real.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('personajes-ar', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-vfx">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">VFX</div>
+                    <div class="banner-main">
+                      <span class="banner-title">AR & VFX</span>
+                      <span class="banner-subtitle">COMPOSICIÓN Y EFECTOS</span>
+                      <i class="bi bi-stars banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Efectos Visuales en AR</h5>
+                    <p class="card-text flex-grow-1">Composición de elementos digitales en un entorno real, con demostraciones y comparativas de antes y después.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('ar-vfx', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-animation">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">3D</div>
+                    <div class="banner-main">
+                      <span class="banner-title">ANIMACIÓN</span>
+                      <span class="banner-subtitle">FORMAS Y MATERIALES</span>
+                      <i class="bi bi-box banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Animación de Formas 3D</h5>
+                    <p class="card-text flex-grow-1">Escena animada con formas tridimensionales, materiales y movimiento.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('animacion-3d', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar cloud">
+                <div class="card portfolio-card h-100 shadow-sm banner-effects">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">TIKTOK</div>
+                    <div class="banner-main">
+                      <span class="banner-title">EFFECT HOUSE</span>
+                      <span class="banner-subtitle">FILTROS INTERACTIVOS & IA</span>
+                      <i class="bi bi-camera-reels-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Filtros AR con Effect House</h5>
+                    <p class="card-text flex-grow-1">Colección de ocho filtros para TikTok: fondos, seguimiento de manos, rostro y cuerpo, postal interactiva, minijuego e inteligencia artificial.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('effect-house', this)" class="btn portfolio-action btn-sm w-100"><i class="bi bi-arrow-up-right me-1" aria-hidden="true"></i> Ver proyecto</button>
+                      <a href="assets/gallery/effect-house/filtros-final.pdf" target="_blank" rel="noopener" class="btn portfolio-action btn-sm w-100"><i class="bi bi-file-earmark-pdf me-1"></i> Catálogo PDF / QR</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-more-wrap">
+              <button type="button" class="btn btn-portfolio-more" id="portfolioMore" hidden aria-expanded="false" aria-controls="projectGrid">Ver todos los proyectos <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></button>
+              <p id="portfolioResults" class="portfolio-results" aria-live="polite"></p>
+            </div>
+          </div>
+        </section><!-- End Portfolio Section -->
+
     <!-- ======= About Section ======= -->
     <section id="about" class="about">
       <div class="container">
 
         <div class="section-title text-center mb-4">
 
-          <h2>Acerca de mí</h2>
+          <span class="section-symbol" aria-hidden="true"><i class="bi bi-person"></i></span><h2>Acerca de mí</h2>
           <p>Mi nombre es <strong>Greys Alexa Almanza Vega</strong> y actualmente me encuentro cursando el octavo
             semestre de la carrera de Ingeniería de Software y Sistemas Computacionales en la Universidad de La Salle
             Bajío. Estoy en búsqueda de oportunidades que me permitan crecer tanto a nivel laboral como personal. Me
@@ -195,7 +689,7 @@
 
         <div class="section-title text-center mb-4">
 
-          <h2>Aptitudes</h2>
+          <span class="section-symbol" aria-hidden="true"><i class="bi bi-code-slash"></i></span><h2>Aptitudes</h2>
           <p>Mis habilidades y tiempo de experiencia</p>
         </div>
 
@@ -683,7 +1177,8 @@
 
         <div class="section-title text-center mb-4">
 
-          <h2>Mi formación</h2>
+          <span class="section-symbol" aria-hidden="true"><i class="bi bi-mortarboard"></i></span><h2>Mi formación</h2>
+          <p>La base académica de mi trabajo en tecnología.</p>
         </div>
 
         <div class="row justify-content-center">
@@ -701,56 +1196,8 @@
             </div>
           </div>
         </div>
-          <!-- <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Mi resumen</h3>
-            <div class="resume-item pb-0">
-              <h4>Greys Almanza</h4>
-              <p><em>Estudio actualmente el 7mo semestre de ingeniería en software y sistemas computacionales</em></p>
-              <ul>
-                <li>Leon,Gto.México</li>
-                <li>771 709 1710</li>
-                <li>greysalexaalmanzavega123@gmail.com</li>
-              </ul>
-            </div> -->
-
-
-
-
-
-
-
-
-        </div>
-        <!-- <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Senior graphic design specialist</h4>
-              <h5>2019 - Present</h5>
-              <p><em>Experion, New York, NY </em></p>
-              <ul>
-                <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
-                <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project. </li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </section> 
-    <!-- End Resume Section -->
+    </section><!-- End Resume Section -->
 
         <!-- ======= Experience Section ======= -->
         <section id="experience" class="experience section-bg">
@@ -758,7 +1205,8 @@
 
             <div class="section-title text-center mb-4">
 
-              <h2>Experiencia Laboral</h2>
+              <span class="section-symbol" aria-hidden="true"><i class="bi bi-briefcase"></i></span><h2>Experiencia Laboral</h2>
+              <p>Desarrollo de software en entornos reales. <a href="#resume" class="section-inline-link">Ver mi formación <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></p>
             </div>
 
             <div class="experience-card">
@@ -836,533 +1284,7 @@
         </section>
 
         <!-- ======= Portfolio Section ======= -->
-        <section id="portfolio" class="portfolio section-bg py-5">
-          <div class="container">
 
-            <div class="section-title text-center mb-5">
-
-              <h2>Portafolio</h2>
-              <p>Proyectos destacados de desarrollo de software</p>
-            </div>
-
-            <div class="portfolio-filter-nav mb-5">
-              <button type="button" class="portfolio-filter-btn active" onclick="filterPortfolio('all', this)"><span>Todos los Proyectos</span></button>
-              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('fullstack', this)"><span>Full-Stack &amp; Web</span></button>
-              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('mobile', this)"><span>Mobile Apps</span></button>
-              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('cloud', this)"><span>Cloud &amp; IA</span></button>
-              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('3d', this)"><span>VR &amp; 3D</span></button>
-              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('ar', this)"><span>AR &amp; Realidad Mixta</span></button>
-            </div>
-
-            <div class="row g-4 justify-content-center">
-
-              <!-- Proyecto Django -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm banner-django">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">BACKEND</div>
-                    <div class="banner-main">
-                      <span class="banner-title">DJANGO</span>
-                      <span class="banner-subtitle">PYTHON WEB APP</span>
-                      <i class="bx bxl-python banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Proyecto Django</h5>
-                    <p class="card-text flex-grow-1">Web App desarrollada con Python y Django.</p>
-                    <div class="mt-auto pt-2 border-top">
-                      <a href="https://github.com/Greys2004/Portafolio/tree/master/BackEnd" target="_blank"
-                        class="btn portfolio-action btn-sm w-100">
-                        <i class="bx bxl-github me-1"></i> Ver Código
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Proyecto MAUI -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm banner-maui">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">MOBILE</div>
-                    <div class="banner-main">
-                      <span class="banner-title">.NET MAUI</span>
-                      <span class="banner-subtitle">CROSS-PLATFORM APP</span>
-                      <i class="bi bi-phone-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Proyecto MAUI</h5>
-                    <p class="card-text flex-grow-1">App multiplataforma construida con .NET MAUI.</p>
-                    <div class="mt-auto pt-2 border-top">
-                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Maui" target="_blank"
-                        class="btn portfolio-action btn-sm w-100">
-                        <i class="bx bxl-github me-1"></i> Ver Código
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Proyecto Kotlin -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm banner-kotlin">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">ANDROID</div>
-                    <div class="banner-main">
-                      <span class="banner-title">KOTLIN</span>
-                      <span class="banner-subtitle">NATIVE MOBILE APP</span>
-                      <i class="bi bi-android2 banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Proyecto Kotlin</h5>
-                    <p class="card-text flex-grow-1">App Android desarrollada nativamente con Kotlin.</p>
-                    <div class="mt-auto pt-2 border-top">
-                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Mobile" target="_blank"
-                        class="btn portfolio-action btn-sm w-100">
-                        <i class="bx bxl-github me-1"></i> Ver Código
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Proyecto HTML/CSS -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm banner-web">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">FRONTEND</div>
-                    <div class="banner-main">
-                      <span class="banner-title">HTML &amp; CSS</span>
-                      <span class="banner-subtitle">RESPONSIVE WEB DESIGN</span>
-                      <i class="bi bi-code-slash banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Proyecto HTML/CSS</h5>
-                    <p class="card-text flex-grow-1">Página web responsiva desarrollada con HTML y CSS.</p>
-                    <div class="mt-auto pt-2 border-top">
-                      <a href="https://github.com/Greys2004/Portafolio/tree/master/DesarrolloWeb-practicas"
-                        target="_blank" class="btn portfolio-action btn-sm w-100">
-                        <i class="bx bxl-github me-1"></i> Ver Código
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Procesamiento de imágenes -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud 3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-image-proc">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">VISION</div>
-                    <div class="banner-main">
-                      <span class="banner-title">IMÁGENES</span>
-                      <span class="banner-subtitle">PROCESAMIENTO PYTHON</span>
-                      <i class="bi bi-eye-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Procesamiento de Imágenes</h5>
-                    <p class="card-text flex-grow-1">Técnicas automáticas para analizar imágenes digitales en Python.
-                    </p>
-                    <div class="mt-auto pt-2 border-top">
-                      <a href="https://github.com/Greys2004/Portafolio/tree/master/Python-ImageProcessing"
-                        target="_blank" class="btn portfolio-action btn-sm w-100">
-                        <i class="bx bxl-github me-1"></i> Ver Código
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Detección de Pastillas Streamlit -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud">
-                <div class="card portfolio-card h-100 shadow-sm banner-pill-det">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">AI OPENCV</div>
-                    <div class="banner-main">
-                      <span class="banner-title">PASTILLAS</span>
-                      <span class="banner-subtitle">DETECCIÓN DE BLISTERS</span>
-                      <i class="bi bi-bounding-box-circles banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Detección de Pastillas</h5>
-                    <p class="card-text flex-grow-1">Detección de cavidades vacías mediante visión artificial en
-                      Streamlit.
-                    </p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <div class="d-flex gap-1">
-                        <a href="https://deteccion-pastillas-ny2bfvx3g8uqt9ta66ryut.streamlit.app/" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          Probar App
-                        </a>
-                        <a href="https://github.com/Greys2004/deteccion-pastillas" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          Ver Código
-                        </a>
-                      </div>
-                      <button onclick="openGallery('pastillas', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-images me-1"></i> Galería / Demo
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Proyecto Jetpack Compose (RecetarioApp) -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm banner-recetario">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">COMPOSE</div>
-                    <div class="banner-main">
-                      <span class="banner-title">RECETARIO</span>
-                      <span class="banner-subtitle">JETPACK COMPOSE APP</span>
-                      <i class="bi bi-book-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">RecetarioApp</h5>
-                    <p class="card-text flex-grow-1">App Android con Jetpack Compose y Clean Architecture.</p>
-                    <div class="mt-auto pt-2 border-top d-flex gap-1">
-                      <a href="https://github.com/PeytonDenisse/RecetarioApp" target="_blank"
-                        class="btn portfolio-action btn-sm flex-fill">
-                        <i class="bx bxl-github me-1"></i> Código
-                      </a>
-                      <button onclick="openGallery('recetario', this)" class="btn portfolio-action btn-sm flex-fill">
-                        <i class="bi bi-images me-1"></i> Galería
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Sistema de Gestión de Tiendas -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm banner-store">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">FULLSTACK</div>
-                    <div class="banner-main">
-                      <span class="banner-title">STORE APP</span>
-                      <span class="banner-subtitle">ANGULAR &amp; .NET CORE</span>
-                      <i class="bi bi-cart-check-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Sistema de Gestión de Tiendas</h5>
-                    <p class="card-text flex-grow-1">Sistema de gestión para tiendas utilizando Angular y .NET.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <div class="d-flex gap-1">
-                        <a href="https://github.com/Greys2004/StoreApp" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          <i class="bx bxl-github"></i> Front
-                        </a>
-                        <a href="https://github.com/Greys2004/StoreAPI" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          <i class="bx bxl-github"></i> API
-                        </a>
-                      </div>
-                      <button onclick="openGallery('store', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-images me-1"></i> Galería / Screenshots
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- NatureApp Cloud & AI -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="cloud fullstack">
-                <div class="card portfolio-card h-100 shadow-sm banner-nature">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">CLOUD AWS</div>
-                    <div class="banner-main">
-                      <span class="banner-title">NATURE APP</span>
-                      <span class="banner-subtitle">CLOUD &amp; AI DEVOPS</span>
-                      <i class="bi bi-cloud-check-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">NatureApp (Cloud &amp; AI)</h5>
-                    <p class="card-text flex-grow-1">Gestión de parques con IA, Docker y CI/CD en AWS.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <div class="d-flex gap-1">
-                        <a href="http://18.224.182.91/admin/trails" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">🚀 Ver App</a>
-                        <a href="http://18.224.182.91:8080/swagger/index.html" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">📑 Swagger</a>
-                      </div>
-                      <div class="d-flex gap-1">
-                        <a href="https://github.com/Greys2004/NatureApp" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">Repo Front</a>
-                        <a href="https://github.com/Greys2004/NatureApi" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">Repo API</a>
-                      </div>
-                      <button onclick="openGallery('nature', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-images me-1"></i> Galería / Capturas
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Proyecto Realidad Virtual & 3D -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-vr">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">VR &amp; 3D</div>
-                    <div class="banner-main">
-                      <span class="banner-title">REALIDAD VR</span>
-                      <span class="banner-subtitle">MODELADO 3D &amp; VR</span>
-                      <i class="bi bi-headset-vr banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Diseño en Realidad Virtual &amp; 3D</h5>
-                    <p class="card-text flex-grow-1">Modelado tridimensional y experiencias inmersivas interactuando con
-                      Autodesk Maya, Blender y entornos VR.</p>
-                    <div class="mt-auto pt-2 border-top d-flex gap-1">
-                      <button onclick="openGallery('vr', this)" class="btn portfolio-action btn-sm flex-fill">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Personajes en Realidad Aumentada -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-characters">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">AR</div>
-                    <div class="banner-main">
-                      <span class="banner-title">PERSONAJES</span>
-                      <span class="banner-subtitle">PERSONAJES EN TU ENTORNO</span>
-                      <i class="bi bi-person-bounding-box banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Personajes en Realidad Aumentada</h5>
-                    <p class="card-text flex-grow-1">Integración de personajes animados, como un superhéroe y un dragón, en un entorno real.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('personajes-ar', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Templo en Realidad Mixta -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-temple">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">MR</div>
-                    <div class="banner-main">
-                      <span class="banner-title">TEMPLO</span>
-                      <span class="banner-subtitle">REALIDAD MIXTA</span>
-                      <i class="bi bi-headset-vr banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Templo en Realidad Mixta</h5>
-                    <p class="card-text flex-grow-1">Exploración de un templo tridimensional integrado en el espacio físico mediante un visor de realidad mixta.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('templo-mr', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Aplicación AR con Unity -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar mobile">
-                <div class="card portfolio-card h-100 shadow-sm banner-unity">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">UNITY</div>
-                    <div class="banner-main">
-                      <span class="banner-title">UNITY AR</span>
-                      <span class="banner-subtitle">EXPERIENCIAS CON MARCADORES</span>
-                      <i class="bi bi-phone-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Aplicación AR con Unity</h5>
-                    <p class="card-text flex-grow-1">Experiencias móviles de realidad aumentada que muestran contenido multimedia y elementos 3D al reconocer imágenes.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('unity-ar', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Efectos Visuales en AR -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-vfx">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">VFX</div>
-                    <div class="banner-main">
-                      <span class="banner-title">AR & VFX</span>
-                      <span class="banner-subtitle">COMPOSICIÓN Y EFECTOS</span>
-                      <i class="bi bi-stars banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Efectos Visuales en AR</h5>
-                    <p class="card-text flex-grow-1">Composición de elementos digitales en un entorno real, con demostraciones y comparativas de antes y después.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('ar-vfx', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Animación de Formas 3D -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-animation">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">3D</div>
-                    <div class="banner-main">
-                      <span class="banner-title">ANIMACIÓN</span>
-                      <span class="banner-subtitle">FORMAS Y MATERIALES</span>
-                      <i class="bi bi-box banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Animación de Formas 3D</h5>
-                    <p class="card-text flex-grow-1">Escena animada con formas tridimensionales, materiales y movimiento.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('animacion-3d', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Filtros AR con Effect House -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar cloud">
-                <div class="card portfolio-card h-100 shadow-sm banner-effects">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">TIKTOK</div>
-                    <div class="banner-main">
-                      <span class="banner-title">EFFECT HOUSE</span>
-                      <span class="banner-subtitle">FILTROS INTERACTIVOS & IA</span>
-                      <i class="bi bi-camera-reels-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Filtros AR con Effect House</h5>
-                    <p class="card-text flex-grow-1">Colección de ocho filtros para TikTok: fondos, seguimiento de manos, rostro y cuerpo, postal interactiva, minijuego e inteligencia artificial.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('effect-house', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
-                      </button>
-                      <a href="assets/gallery/effect-house/filtros-final.pdf" target="_blank" rel="noopener" class="btn portfolio-action btn-sm w-100"><i class="bi bi-file-earmark-pdf me-1"></i> Catálogo PDF / QR</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Arcade AR con seguimiento de imagen -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
-                <div class="card portfolio-card h-100 shadow-sm banner-arcade">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">AR TRACKING</div>
-                    <div class="banner-main">
-                      <span class="banner-title">ARCADE AR</span>
-                      <span class="banner-subtitle">SEGUIMIENTO DE IMAGEN</span>
-                      <i class="bi bi-controller banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Arcade AR con Effect House</h5>
-                    <p class="card-text flex-grow-1">Escena de realidad aumentada con personajes arcade y seguimiento de imagen. Integra elementos 3D sobre un marcador físico mediante Effect House y Visual Scripting.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <button type="button" onclick="openGallery('arcade-ar', this)" class="btn portfolio-action btn-sm w-100">
-                        <i class="bi bi-images me-1"></i> Galería, demos y QR
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Reportes Urbanos -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack cloud">
-                <div class="card portfolio-card h-100 shadow-sm banner-urban">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">WEB</div>
-                    <div class="banner-main">
-                      <span class="banner-title">URBANOS</span>
-                      <span class="banner-subtitle">REPORTES CIUDADANOS</span>
-                      <i class="bi bi-buildings-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Reportes Urbanos</h5>
-                    <p class="card-text flex-grow-1">Plataforma para la gestión y reporte ciudadano de incidencias en
-                      infraestructura urbana.</p>
-                    <div class="mt-auto pt-2 border-top d-grid gap-1">
-                      <div class="d-flex gap-1">
-                        <a href="https://geo-map-gilt.vercel.app/" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">🚀 Ver App</a>
-                        <a href="https://geo-map-gilt.vercel.app/api-docs/" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">📑 Swagger</a>
-                      </div>
-                      <div class="d-flex gap-1">
-                        <a href="https://github.com/Greys2004/GeoMap" target="_blank"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          <i class="bx bxl-github me-1"></i> Repositorio
-                        </a>
-                        <button onclick="openGallery('urbanos', this)"
-                          class="btn portfolio-action btn-sm flex-fill">
-                          <i class="bi bi-images me-1"></i> Galería
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- VetCare -->
-              <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm banner-vet">
-                  <div class="portfolio-banner">
-                    <div class="banner-sidebar">FULLSTACK</div>
-                    <div class="banner-main">
-                      <span class="banner-title">VETCARE</span>
-                      <span class="banner-subtitle">GESTIÓN VETERINARIA</span>
-                      <i class="bi bi-heart-pulse-fill banner-icon"></i>
-                    </div>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">VetCare</h5>
-                    <p class="card-text flex-grow-1">Sistema de gestión para clínicas veterinarias, historial clínico de
-                      mascotas y agendamiento de citas.</p>
-                    <div class="mt-auto pt-2 border-top d-flex gap-1">
-                      <a href="https://github.com/semestre/vetCare" target="_blank"
-                        class="btn portfolio-action btn-sm flex-fill">
-                        <i class="bx bxl-github me-1"></i> Repositorio
-                      </a>
-                      <button onclick="openGallery('vetcare', this)" class="btn portfolio-action btn-sm flex-fill">
-                        <i class="bi bi-images me-1"></i> Galería
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-        </section>
-        <!-- End Portfolio Section -->
 
         <!-- ======= Certifications Section ======= -->
         <section id="certifications" class="certifications section-bg py-5">
@@ -1370,7 +1292,7 @@
 
             <div class="section-title text-center mb-5">
 
-              <h2>Certificaciones y Logros</h2>
+              <span class="section-symbol" aria-hidden="true"><i class="bi bi-patch-check"></i></span><h2>Certificaciones y Logros</h2>
               <p>Cursos, especializaciones y reconocimientos que avalan mis competencias técnicas.</p>
             </div>
 
@@ -1591,7 +1513,7 @@
 
             <div class="section-title text-center mb-4">
 
-              <h2>Habilidades Personales</h2>
+              <span class="section-symbol" aria-hidden="true"><i class="bi bi-stars"></i></span><h2>Habilidades Personales</h2>
               <p>Fortalezas interpersonales y metodológicas que caracterizan mi desempeño profesional.</p>
               <!--  <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
             </div>
@@ -1749,7 +1671,7 @@
 
             <div class="section-title text-center mb-4">
 
-              <h2>Mi contacto</h2>
+              <span class="section-symbol" aria-hidden="true"><i class="bi bi-chat-square-text"></i></span><h2>Mi contacto</h2>
               <p>Estoy a su servicio. Muchas gracias por tomarse el tiempo de consultar mi portafolio.</p>
             </div>
 
@@ -1870,6 +1792,7 @@
       "arcade-ar": {
         "title": "Arcade AR con Effect House",
         "folder": "assets/gallery/arcade-ar/",
+        poster: 'assets/img/project-previews/arcade-ar.webp',
         "photos": [
                 "assets/gallery/arcade-ar/editor-effect-house.jpeg",
                 "assets/gallery/arcade-ar/marcador.png"
@@ -1894,6 +1817,7 @@
       "personajes-ar": {
             "title": "Personajes en Realidad Aumentada",
             "folder": "assets/gallery/personajes-ar/",
+        poster: 'assets/img/project-previews/personajes-ar.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/personajes-ar/superheroe.mp4",
@@ -1907,6 +1831,7 @@
       "templo-mr": {
             "title": "Templo en Realidad Mixta",
             "folder": "assets/gallery/templo-mr/",
+        poster: 'assets/img/project-previews/templo-mr.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/templo-mr/templo.mp4"
@@ -1918,6 +1843,7 @@
       "unity-ar": {
             "title": "Aplicación AR con Unity",
             "folder": "assets/gallery/unity-ar/",
+        poster: 'assets/img/project-previews/unity-ar.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/unity-ar/demo.mp4"
@@ -1929,6 +1855,7 @@
       "ar-vfx": {
             "title": "Efectos Visuales en AR",
             "folder": "assets/gallery/ar-vfx/",
+        poster: 'assets/img/project-previews/ar-vfx.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/ar-vfx/composicion-final.mp4",
@@ -1946,6 +1873,7 @@
       "animacion-3d": {
             "title": "Animación de Formas 3D",
             "folder": "assets/gallery/animacion-3d/",
+        poster: 'assets/img/project-previews/animacion-3d.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/animacion-3d/animacion.mp4"
@@ -1957,6 +1885,7 @@
       "effect-house": {
             "title": "Filtros AR con Effect House",
             "folder": "assets/gallery/effect-house/",
+        poster: 'assets/img/project-previews/effect-house.webp',
             "photos": [],
             "videos": [
                   "assets/gallery/effect-house/background.mp4",
@@ -1993,6 +1922,7 @@
       'vr': {
         title: 'Diseño en Realidad Virtual & 3D',
         folder: 'assets/gallery/vr/',
+        poster: 'assets/img/project-previews/vr.webp',
         photos: [],
         videos: [
           'assets/gallery/vr/1.mp4',
@@ -2007,36 +1937,42 @@
       'store': {
         title: 'Sistema de Gestión de Tiendas',
         folder: 'assets/gallery/store-app/',
+        poster: 'assets/img/project-previews/store-app.webp',
         photos: [],
         videos: ['assets/gallery/store-app/1.mp4']
       },
       'pastillas': {
         title: 'Detección de Pastillas',
         folder: 'assets/gallery/pastillas/',
+        poster: 'assets/img/project-previews/pastillas.webp',
         photos: [],
         videos: ['assets/gallery/pastillas/1.mp4']
       },
       'nature': {
         title: 'NatureApp Cloud & AI',
         folder: 'assets/gallery/nature-app/',
+        poster: 'assets/img/project-previews/nature-app.webp',
         photos: [],
         videos: ['assets/gallery/nature-app/1.mp4']
       },
       'recetario': {
         title: 'RecetarioApp',
         folder: 'assets/gallery/recetario/',
+        poster: 'assets/img/project-previews/recetario.webp',
         photos: [],
         videos: ['assets/gallery/recetario/1.mp4']
       },
       'urbanos': {
         title: 'Reportes Urbanos',
         folder: 'assets/gallery/reportes-urbanos/',
+        poster: 'assets/img/project-previews/reportes-urbanos.webp',
         photos: [],
         videos: ['assets/gallery/reportes-urbanos/1.mp4']
       },
       'vetcare': {
         title: 'VetCare',
         folder: 'assets/gallery/vetcare/',
+        poster: 'assets/img/project-previews/vetcare.webp',
         photos: [],
         videos: ['assets/gallery/vetcare/1.mp4']
       }
@@ -2166,7 +2102,7 @@
 
           // Reproductor principal estilo Cine
           html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden gallery-video-frame shadow-sm mb-3 border">';
-          html += '<video id="mainTheaterVideo" controls preload="metadata" class="w-100 h-100">';
+          html += '<video id="mainTheaterVideo" controls playsinline preload="metadata" poster="' + (media.poster || '') + '" class="w-100 h-100">';
           html += '<source id="mainTheaterSource" src="' + allVideos[0] + '" type="video/mp4">';
           html += '</video>';
           html += '</div>';
@@ -2192,7 +2128,7 @@
           html += '<span class="text-muted font-monospace small">' + fileName + '</span>';
           html += '</div>';
           html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden gallery-video-frame shadow-sm border">';
-          html += '<video controls preload="metadata" class="w-100 h-100">';
+          html += '<video controls playsinline preload="metadata" poster="' + (media.poster || '') + '" class="w-100 h-100">';
           html += '<source src="' + vid + '" type="video/mp4">';
           html += '</video>';
           html += '</div>';
@@ -2274,6 +2210,7 @@
     }
 
     function filterPortfolio(cat, btn) {
+      if (window.portfolioDesign) { window.portfolioDesign.filter(cat, btn); return; }
       var buttons = document.querySelectorAll('.portfolio-filter-btn');
       buttons.forEach(function(b) { b.classList.remove('active'); });
       if (btn) btn.classList.add('active');
@@ -2315,6 +2252,7 @@
   </script>
 
   <script src="assets/js/language.js"></script>
+  <script src="assets/js/design.js"></script>
 
 </body>
 
