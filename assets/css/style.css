@@ -1923,6 +1923,31 @@ section {
   box-shadow: 0 6px 16px rgba(0,0,0,0.06);
 }
 
+/* Certificate symbols use the same footprint as the existing AWS badges. */
+.credential-icon {
+  display: grid;
+  place-items: center;
+  font-size: 2.6rem;
+}
+
+.credential-badge-transparent {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+.credential-icon-datacamp {
+  background-color: #e8f8ef;
+  color: #17724a;
+}
+
+.credential-icon-git {
+  background-color: #fff0e9;
+  color: #ac452b;
+}
+
 .credly-badge-info h4 {
   font-size: 1.15rem;
   font-weight: 700;
@@ -2791,4 +2816,158 @@ section + section {
   --project-tint: #e7f7f3;
   --project-ink: #084c48;
   --project-accent: #12796d;
+}
+
+.banner-arcade {
+  --project-tint: #e7f9fc;
+  --project-ink: #145568;
+  --project-accent: #087a94;
+}
+
+.gallery-qr-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  background: var(--project-tint, #f8fafc);
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+.gallery-qr-panel > .gallery-image-button {
+  flex: 0 1 220px;
+  max-width: 100%;
+}
+
+.gallery-qr-panel > div {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.gallery-qr-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.gallery-image-button {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.gallery-image-button:focus-visible {
+  outline: 3px solid var(--project-accent, #315d8c);
+  outline-offset: 4px;
+}
+
+#galleryModal {
+  --bs-modal-zindex: 11010;
+}
+
+.modal-backdrop {
+  --bs-backdrop-zindex: 11000;
+}
+
+#galleryModal .modal-header {
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+#galleryModal .modal-title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#galleryCloseButton {
+  flex: 0 0 44px;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 12px;
+  background-size: 16px;
+  opacity: 0.85;
+}
+
+#galleryModal .modal-fullscreen .modal-content {
+  height: 100vh;
+  height: 100dvh;
+  min-width: 0;
+  border-radius: 0 !important;
+}
+
+#galleryModal .modal-fullscreen .modal-body {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: clamp(12px, 3vw, 24px) !important;
+}
+
+#galleryModal .modal-fullscreen .gallery-image-viewer {
+  flex: 1;
+}
+
+.gallery-image-viewer {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.gallery-image-viewer > button {
+  justify-self: start;
+}
+
+.gallery-image-viewer > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.gallery-qr-steps {
+  counter-reset: qr-step;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.gallery-qr-steps li {
+  counter-increment: qr-step;
+  position: relative;
+  padding-left: 2.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.gallery-qr-steps li::before {
+  content: counter(qr-step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--project-ink, #254b77);
+  font-weight: 700;
+}
+
+.gallery-qr-steps li:last-child {
+  margin-bottom: 0;
+}
+
+.gallery-qr-steps p {
+  margin: 0.15rem 0 0;
+  font-size: 0.875rem;
+  color: #475569;
 }
