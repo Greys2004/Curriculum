@@ -688,15 +688,15 @@
 
         <div class="row justify-content-center">
           <div class="col-lg-8">
-            <div class="card border-0 shadow-sm rounded-4 p-4 text-center bg-white border">
+            <div class="card education-card shadow-sm rounded-4 p-4 text-center">
               <div class="mb-2">
-                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill"><i class="bi bi-calendar3 me-1"></i> 2023 – Actualidad</span>
+                <span class="badge education-badge fw-bold px-3 py-2 rounded-pill"><i class="bi bi-calendar3 me-1"></i> 2023 – Actualidad</span>
               </div>
               <h3 class="fw-bold text-dark mb-1">Universidad de La Salle Bajío</h3>
-              <h5 class="text-primary fw-semibold mb-3">Ingeniería en Software y Sistemas Computacionales</h5>
+              <h5 class="education-program fw-semibold mb-3">Ingeniería en Software y Sistemas Computacionales</h5>
               <div class="d-flex justify-content-center gap-2 flex-wrap">
-                <span class="badge bg-warning-subtle text-dark border border-warning px-3 py-2 rounded-pill fw-bold"><i class="bi bi-award-fill text-warning me-1"></i> Promedio Académico: 9.8</span>
-                <span class="badge bg-secondary-subtle text-dark px-3 py-2 rounded-pill fw-bold"><i class="bi bi-mortarboard-fill me-1"></i> 8.º Semestre</span>
+                <span class="badge education-badge education-badge-highlight px-3 py-2 rounded-pill fw-bold"><i class="bi bi-award-fill me-1"></i> Promedio Académico: 9.8</span>
+                <span class="badge education-badge px-3 py-2 rounded-pill fw-bold"><i class="bi bi-mortarboard-fill me-1"></i> 8.º Semestre</span>
               </div>
             </div>
           </div>
@@ -851,14 +851,15 @@
               <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('mobile', this)"><span>Mobile Apps</span></button>
               <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('cloud', this)"><span>Cloud &amp; IA</span></button>
               <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('3d', this)"><span>VR &amp; 3D</span></button>
+              <button type="button" class="portfolio-filter-btn" onclick="filterPortfolio('ar', this)"><span>AR &amp; Realidad Mixta</span></button>
             </div>
 
             <div class="row g-4 justify-content-center">
 
               <!-- Proyecto Django -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-django">
+                <div class="card portfolio-card h-100 shadow-sm banner-django">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">BACKEND</div>
                     <div class="banner-main">
                       <span class="banner-title">DJANGO</span>
@@ -871,7 +872,7 @@
                     <p class="card-text flex-grow-1">Web App desarrollada con Python y Django.</p>
                     <div class="mt-auto pt-2 border-top">
                       <a href="https://github.com/Greys2004/Portafolio/tree/master/BackEnd" target="_blank"
-                        class="btn btn-dark btn-sm w-100">
+                        class="btn portfolio-action btn-sm w-100">
                         <i class="bx bxl-github me-1"></i> Ver Código
                       </a>
                     </div>
@@ -881,8 +882,8 @@
 
               <!-- Proyecto MAUI -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-maui">
+                <div class="card portfolio-card h-100 shadow-sm banner-maui">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">MOBILE</div>
                     <div class="banner-main">
                       <span class="banner-title">.NET MAUI</span>
@@ -895,7 +896,7 @@
                     <p class="card-text flex-grow-1">App multiplataforma construida con .NET MAUI.</p>
                     <div class="mt-auto pt-2 border-top">
                       <a href="https://github.com/Greys2004/Portafolio/tree/master/Maui" target="_blank"
-                        class="btn btn-dark btn-sm w-100">
+                        class="btn portfolio-action btn-sm w-100">
                         <i class="bx bxl-github me-1"></i> Ver Código
                       </a>
                     </div>
@@ -905,8 +906,8 @@
 
               <!-- Proyecto Kotlin -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-kotlin">
+                <div class="card portfolio-card h-100 shadow-sm banner-kotlin">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">ANDROID</div>
                     <div class="banner-main">
                       <span class="banner-title">KOTLIN</span>
@@ -919,7 +920,7 @@
                     <p class="card-text flex-grow-1">App Android desarrollada nativamente con Kotlin.</p>
                     <div class="mt-auto pt-2 border-top">
                       <a href="https://github.com/Greys2004/Portafolio/tree/master/Mobile" target="_blank"
-                        class="btn btn-dark btn-sm w-100">
+                        class="btn portfolio-action btn-sm w-100">
                         <i class="bx bxl-github me-1"></i> Ver Código
                       </a>
                     </div>
@@ -929,8 +930,8 @@
 
               <!-- Proyecto HTML/CSS -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-web">
+                <div class="card portfolio-card h-100 shadow-sm banner-web">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">FRONTEND</div>
                     <div class="banner-main">
                       <span class="banner-title">HTML &amp; CSS</span>
@@ -943,7 +944,7 @@
                     <p class="card-text flex-grow-1">Página web responsiva desarrollada con HTML y CSS.</p>
                     <div class="mt-auto pt-2 border-top">
                       <a href="https://github.com/Greys2004/Portafolio/tree/master/DesarrolloWeb-practicas"
-                        target="_blank" class="btn btn-dark btn-sm w-100">
+                        target="_blank" class="btn portfolio-action btn-sm w-100">
                         <i class="bx bxl-github me-1"></i> Ver Código
                       </a>
                     </div>
@@ -953,8 +954,8 @@
 
               <!-- Procesamiento de imágenes -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="cloud 3d">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-image-proc">
+                <div class="card portfolio-card h-100 shadow-sm banner-image-proc">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">VISION</div>
                     <div class="banner-main">
                       <span class="banner-title">IMÁGENES</span>
@@ -968,7 +969,7 @@
                     </p>
                     <div class="mt-auto pt-2 border-top">
                       <a href="https://github.com/Greys2004/Portafolio/tree/master/Python-ImageProcessing"
-                        target="_blank" class="btn btn-dark btn-sm w-100">
+                        target="_blank" class="btn portfolio-action btn-sm w-100">
                         <i class="bx bxl-github me-1"></i> Ver Código
                       </a>
                     </div>
@@ -978,8 +979,8 @@
 
               <!-- Detección de Pastillas Streamlit -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="cloud">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-pill-det">
+                <div class="card portfolio-card h-100 shadow-sm banner-pill-det">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">AI OPENCV</div>
                     <div class="banner-main">
                       <span class="banner-title">PASTILLAS</span>
@@ -995,15 +996,15 @@
                     <div class="mt-auto pt-2 border-top d-grid gap-1">
                       <div class="d-flex gap-1">
                         <a href="https://deteccion-pastillas-ny2bfvx3g8uqt9ta66ryut.streamlit.app/" target="_blank"
-                          class="btn btn-primary btn-sm flex-fill">
+                          class="btn portfolio-action btn-sm flex-fill">
                           Probar App
                         </a>
                         <a href="https://github.com/Greys2004/deteccion-pastillas" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">
+                          class="btn portfolio-action btn-sm flex-fill">
                           Ver Código
                         </a>
                       </div>
-                      <button onclick="openGallery('pastillas')" class="btn btn-outline-secondary btn-sm w-100">
+                      <button onclick="openGallery('pastillas', this)" class="btn portfolio-action btn-sm w-100">
                         <i class="bi bi-images me-1"></i> Galería / Demo
                       </button>
                     </div>
@@ -1013,8 +1014,8 @@
 
               <!-- Proyecto Jetpack Compose (RecetarioApp) -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="mobile">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-recetario">
+                <div class="card portfolio-card h-100 shadow-sm banner-recetario">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">COMPOSE</div>
                     <div class="banner-main">
                       <span class="banner-title">RECETARIO</span>
@@ -1027,10 +1028,10 @@
                     <p class="card-text flex-grow-1">App Android con Jetpack Compose y Clean Architecture.</p>
                     <div class="mt-auto pt-2 border-top d-flex gap-1">
                       <a href="https://github.com/PeytonDenisse/RecetarioApp" target="_blank"
-                        class="btn btn-dark btn-sm flex-fill">
+                        class="btn portfolio-action btn-sm flex-fill">
                         <i class="bx bxl-github me-1"></i> Código
                       </a>
-                      <button onclick="openGallery('recetario')" class="btn btn-outline-danger btn-sm flex-fill">
+                      <button onclick="openGallery('recetario', this)" class="btn portfolio-action btn-sm flex-fill">
                         <i class="bi bi-images me-1"></i> Galería
                       </button>
                     </div>
@@ -1040,8 +1041,8 @@
 
               <!-- Sistema de Gestión de Tiendas -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-store">
+                <div class="card portfolio-card h-100 shadow-sm banner-store">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">FULLSTACK</div>
                     <div class="banner-main">
                       <span class="banner-title">STORE APP</span>
@@ -1055,16 +1056,15 @@
                     <div class="mt-auto pt-2 border-top d-grid gap-1">
                       <div class="d-flex gap-1">
                         <a href="https://github.com/Greys2004/StoreApp" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">
+                          class="btn portfolio-action btn-sm flex-fill">
                           <i class="bx bxl-github"></i> Front
                         </a>
                         <a href="https://github.com/Greys2004/StoreAPI" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">
+                          class="btn portfolio-action btn-sm flex-fill">
                           <i class="bx bxl-github"></i> API
                         </a>
                       </div>
-                      <button onclick="openGallery('store')" class="btn btn-outline-indigo btn-sm w-100"
-                        style="color: #4f46e5; border-color: #c7d2fe;">
+                      <button onclick="openGallery('store', this)" class="btn portfolio-action btn-sm w-100">
                         <i class="bi bi-images me-1"></i> Galería / Screenshots
                       </button>
                     </div>
@@ -1074,8 +1074,8 @@
 
               <!-- NatureApp Cloud & AI -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="cloud fullstack">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-nature">
+                <div class="card portfolio-card h-100 shadow-sm banner-nature">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">CLOUD AWS</div>
                     <div class="banner-main">
                       <span class="banner-title">NATURE APP</span>
@@ -1089,17 +1089,17 @@
                     <div class="mt-auto pt-2 border-top d-grid gap-1">
                       <div class="d-flex gap-1">
                         <a href="http://18.224.182.91/admin/trails" target="_blank"
-                          class="btn btn-primary btn-sm flex-fill">🚀 Ver App</a>
+                          class="btn portfolio-action btn-sm flex-fill">🚀 Ver App</a>
                         <a href="http://18.224.182.91:8080/swagger/index.html" target="_blank"
-                          class="btn btn-info btn-sm text-white flex-fill">📑 Swagger</a>
+                          class="btn portfolio-action btn-sm flex-fill">📑 Swagger</a>
                       </div>
                       <div class="d-flex gap-1">
                         <a href="https://github.com/Greys2004/NatureApp" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">Repo Front</a>
+                          class="btn portfolio-action btn-sm flex-fill">Repo Front</a>
                         <a href="https://github.com/Greys2004/NatureApi" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">Repo API</a>
+                          class="btn portfolio-action btn-sm flex-fill">Repo API</a>
                       </div>
-                      <button onclick="openGallery('nature')" class="btn btn-outline-success btn-sm w-100">
+                      <button onclick="openGallery('nature', this)" class="btn portfolio-action btn-sm w-100">
                         <i class="bi bi-images me-1"></i> Galería / Capturas
                       </button>
                     </div>
@@ -1109,8 +1109,8 @@
 
               <!-- Proyecto Realidad Virtual & 3D -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-vr">
+                <div class="card portfolio-card h-100 shadow-sm banner-vr">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">VR &amp; 3D</div>
                     <div class="banner-main">
                       <span class="banner-title">REALIDAD VR</span>
@@ -1123,7 +1123,7 @@
                     <p class="card-text flex-grow-1">Modelado tridimensional y experiencias inmersivas interactuando con
                       Autodesk Maya, Blender y entornos VR.</p>
                     <div class="mt-auto pt-2 border-top d-flex gap-1">
-                      <button onclick="openGallery('vr')" class="btn btn-outline-primary btn-sm flex-fill">
+                      <button onclick="openGallery('vr', this)" class="btn portfolio-action btn-sm flex-fill">
                         <i class="bi bi-film me-1"></i> Galería &amp; Videos
                       </button>
                     </div>
@@ -1131,10 +1131,149 @@
                 </div>
               </div>
 
+              <!-- Personajes en Realidad Aumentada -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-characters">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">AR</div>
+                    <div class="banner-main">
+                      <span class="banner-title">PERSONAJES</span>
+                      <span class="banner-subtitle">PERSONAJES EN TU ENTORNO</span>
+                      <i class="bi bi-person-bounding-box banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Personajes en Realidad Aumentada</h5>
+                    <p class="card-text flex-grow-1">Integración de personajes animados, como un superhéroe y un dragón, en un entorno real.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('personajes-ar', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Templo en Realidad Mixta -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-temple">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">MR</div>
+                    <div class="banner-main">
+                      <span class="banner-title">TEMPLO</span>
+                      <span class="banner-subtitle">REALIDAD MIXTA</span>
+                      <i class="bi bi-headset-vr banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Templo en Realidad Mixta</h5>
+                    <p class="card-text flex-grow-1">Exploración de un templo tridimensional integrado en el espacio físico mediante un visor de realidad mixta.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('templo-mr', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Aplicación AR con Unity -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar mobile">
+                <div class="card portfolio-card h-100 shadow-sm banner-unity">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">UNITY</div>
+                    <div class="banner-main">
+                      <span class="banner-title">UNITY AR</span>
+                      <span class="banner-subtitle">EXPERIENCIAS CON MARCADORES</span>
+                      <i class="bi bi-phone-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Aplicación AR con Unity</h5>
+                    <p class="card-text flex-grow-1">Experiencias móviles de realidad aumentada que muestran contenido multimedia y elementos 3D al reconocer imágenes.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('unity-ar', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Efectos Visuales en AR -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar 3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-vfx">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">VFX</div>
+                    <div class="banner-main">
+                      <span class="banner-title">AR & VFX</span>
+                      <span class="banner-subtitle">COMPOSICIÓN Y EFECTOS</span>
+                      <i class="bi bi-stars banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Efectos Visuales en AR</h5>
+                    <p class="card-text flex-grow-1">Composición de elementos digitales en un entorno real, con demostraciones y comparativas de antes y después.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('ar-vfx', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Animación de Formas 3D -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="3d">
+                <div class="card portfolio-card h-100 shadow-sm banner-animation">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">3D</div>
+                    <div class="banner-main">
+                      <span class="banner-title">ANIMACIÓN</span>
+                      <span class="banner-subtitle">FORMAS Y MATERIALES</span>
+                      <i class="bi bi-box banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Animación de Formas 3D</h5>
+                    <p class="card-text flex-grow-1">Escena animada con formas tridimensionales, materiales y movimiento.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('animacion-3d', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Filtros AR con Effect House -->
+              <div class="col-lg-4 col-md-6" data-portfolio-category="ar cloud">
+                <div class="card portfolio-card h-100 shadow-sm banner-effects">
+                  <div class="portfolio-banner">
+                    <div class="banner-sidebar">TIKTOK</div>
+                    <div class="banner-main">
+                      <span class="banner-title">EFFECT HOUSE</span>
+                      <span class="banner-subtitle">FILTROS INTERACTIVOS & IA</span>
+                      <i class="bi bi-camera-reels-fill banner-icon"></i>
+                    </div>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Filtros AR con Effect House</h5>
+                    <p class="card-text flex-grow-1">Colección de ocho filtros para TikTok: fondos, seguimiento de manos, rostro y cuerpo, postal interactiva, minijuego e inteligencia artificial.</p>
+                    <div class="mt-auto pt-2 border-top d-grid gap-1">
+                      <button type="button" onclick="openGallery('effect-house', this)" class="btn portfolio-action btn-sm w-100">
+                        <i class="bi bi-film me-1"></i> Galería &amp; Videos
+                      </button>
+                      <a href="assets/gallery/effect-house/filtros-final.pdf" target="_blank" rel="noopener" class="btn portfolio-action btn-sm w-100"><i class="bi bi-file-earmark-pdf me-1"></i> Catálogo PDF / QR</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
               <!-- Reportes Urbanos -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack cloud">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-urban">
+                <div class="card portfolio-card h-100 shadow-sm banner-urban">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">WEB</div>
                     <div class="banner-main">
                       <span class="banner-title">URBANOS</span>
@@ -1149,17 +1288,17 @@
                     <div class="mt-auto pt-2 border-top d-grid gap-1">
                       <div class="d-flex gap-1">
                         <a href="https://geo-map-gilt.vercel.app/" target="_blank"
-                          class="btn btn-primary btn-sm flex-fill">🚀 Ver App</a>
+                          class="btn portfolio-action btn-sm flex-fill">🚀 Ver App</a>
                         <a href="https://geo-map-gilt.vercel.app/api-docs/" target="_blank"
-                          class="btn btn-info btn-sm text-white flex-fill">📑 Swagger</a>
+                          class="btn portfolio-action btn-sm flex-fill">📑 Swagger</a>
                       </div>
                       <div class="d-flex gap-1">
                         <a href="https://github.com/Greys2004/GeoMap" target="_blank"
-                          class="btn btn-dark btn-sm flex-fill">
+                          class="btn portfolio-action btn-sm flex-fill">
                           <i class="bx bxl-github me-1"></i> Repositorio
                         </a>
-                        <button onclick="openGallery('urbanos')"
-                          class="btn btn-outline-warning btn-sm flex-fill text-dark">
+                        <button onclick="openGallery('urbanos', this)"
+                          class="btn portfolio-action btn-sm flex-fill">
                           <i class="bi bi-images me-1"></i> Galería
                         </button>
                       </div>
@@ -1170,8 +1309,8 @@
 
               <!-- VetCare -->
               <div class="col-lg-4 col-md-6" data-portfolio-category="fullstack">
-                <div class="card portfolio-card h-100 shadow-sm">
-                  <div class="portfolio-banner banner-vet">
+                <div class="card portfolio-card h-100 shadow-sm banner-vet">
+                  <div class="portfolio-banner">
                     <div class="banner-sidebar">FULLSTACK</div>
                     <div class="banner-main">
                       <span class="banner-title">VETCARE</span>
@@ -1185,10 +1324,10 @@
                       mascotas y agendamiento de citas.</p>
                     <div class="mt-auto pt-2 border-top d-flex gap-1">
                       <a href="https://github.com/semestre/vetCare" target="_blank"
-                        class="btn btn-dark btn-sm flex-fill">
+                        class="btn portfolio-action btn-sm flex-fill">
                         <i class="bx bxl-github me-1"></i> Repositorio
                       </a>
-                      <button onclick="openGallery('vetcare')" class="btn btn-outline-success btn-sm flex-fill">
+                      <button onclick="openGallery('vetcare', this)" class="btn portfolio-action btn-sm flex-fill">
                         <i class="bi bi-images me-1"></i> Galería
                       </button>
                     </div>
@@ -1583,10 +1722,10 @@
   <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered">
       <div class="modal-content rounded-4 border-0 shadow-lg">
-        <div class="modal-header border-0 bg-dark text-white rounded-top-4">
-          <h5 class="modal-title fw-bold" id="galleryModalTitle"><i class="bi bi-images me-2 text-primary"></i> Galería
+        <div class="modal-header gallery-header border-0 rounded-top-4">
+          <h5 class="modal-title fw-bold" id="galleryModalTitle"><i class="bi bi-images me-2"></i> Galería
             de Multimedia</h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
         </div>
         <div class="modal-body p-4" id="galleryModalBody">
           <!-- Dynamic content inserted by openGallery JS function -->
@@ -1598,6 +1737,106 @@
   <!-- Dynamic Auto-Detection Gallery Handler Script -->
   <script>
     var projectMediaData = {
+
+      "personajes-ar": {
+            "title": "Personajes en Realidad Aumentada",
+            "folder": "assets/gallery/personajes-ar/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/personajes-ar/superheroe.mp4",
+                  "assets/gallery/personajes-ar/dragon.mp4"
+            ],
+            "videoTitles": [
+                  "Superhéroe en AR",
+                  "Dragón en AR"
+            ]
+      },
+      "templo-mr": {
+            "title": "Templo en Realidad Mixta",
+            "folder": "assets/gallery/templo-mr/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/templo-mr/templo.mp4"
+            ],
+            "videoTitles": [
+                  "Recorrido del templo"
+            ]
+      },
+      "unity-ar": {
+            "title": "Aplicación AR con Unity",
+            "folder": "assets/gallery/unity-ar/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/unity-ar/demo.mp4"
+            ],
+            "videoTitles": [
+                  "Demostración de Unity AR"
+            ]
+      },
+      "ar-vfx": {
+            "title": "Efectos Visuales en AR",
+            "folder": "assets/gallery/ar-vfx/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/ar-vfx/composicion-final.mp4",
+                  "assets/gallery/ar-vfx/ar-vfx.mp4",
+                  "assets/gallery/ar-vfx/antes-despues.mp4",
+                  "assets/gallery/ar-vfx/ar-vfx-comparativa.mp4"
+            ],
+            "videoTitles": [
+                  "Composición final",
+                  "Demostración AR / VFX",
+                  "Antes y después",
+                  "Comparativa AR / VFX"
+            ]
+      },
+      "animacion-3d": {
+            "title": "Animación de Formas 3D",
+            "folder": "assets/gallery/animacion-3d/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/animacion-3d/animacion.mp4"
+            ],
+            "videoTitles": [
+                  "Animación de formas y materiales"
+            ]
+      },
+      "effect-house": {
+            "title": "Filtros AR con Effect House",
+            "folder": "assets/gallery/effect-house/",
+            "photos": [],
+            "videos": [
+                  "assets/gallery/effect-house/background.mp4",
+                  "assets/gallery/effect-house/hand-tracking.mp4",
+                  "assets/gallery/effect-house/postal.mp4",
+                  "assets/gallery/effect-house/casco.mp4",
+                  "assets/gallery/effect-house/ia.mp4",
+                  "assets/gallery/effect-house/juego-alien.mp4",
+                  "assets/gallery/effect-house/cuerpo-robot.mp4",
+                  "assets/gallery/effect-house/estilo-libre.mp4"
+            ],
+            "videoTitles": [
+                  "Background",
+                  "Hand Tracking",
+                  "Postal interactiva",
+                  "Casco / Face Tracking",
+                  "IA experimental",
+                  "Minijuego Alien",
+                  "Body Tracking",
+                  "Temática libre"
+            ],
+            "documents": [
+                  {
+                        "src": "assets/gallery/effect-house/filtros-final.pdf",
+                        "title": "Catálogo de filtros y códigos QR"
+                  },
+                  {
+                        "src": "assets/gallery/effect-house/filtros-referencia.pdf",
+                        "title": "Documento de referencia de filtros"
+                  }
+            ]
+      }
+,
       'vr': {
         title: 'Diseño en Realidad Virtual & 3D',
         folder: 'assets/gallery/vr/',
@@ -1665,48 +1904,56 @@
         if (window.portfolioLanguage) window.portfolioLanguage.translate(counter);
       }
 
-      var btns = document.querySelectorAll('.video-nav-btn');
-      btns.forEach(function (b) {
-        b.classList.remove('btn-primary', 'shadow');
-        b.classList.add('btn-outline-secondary', 'bg-white', 'text-dark');
+      document.querySelectorAll('.video-nav-btn').forEach(function (button) {
+        button.classList.toggle('active', button === btnElem);
+        button.setAttribute('aria-pressed', button === btnElem);
       });
-      if (btnElem) {
-        btnElem.classList.remove('btn-outline-secondary', 'bg-white', 'text-dark');
-        btnElem.classList.add('btn-primary', 'shadow');
-      }
     }
 
-    async function openGallery(key) {
+    document.getElementById('galleryModal').addEventListener('hidden.bs.modal', function () {
+      this.querySelectorAll('video').forEach(function (video) { video.pause(); });
+    });
+
+    async function openGallery(key, trigger) {
       var media = projectMediaData[key] || { title: key, folder: 'assets/gallery/' + key + '/', photos: [], videos: [] };
       var titleElem = document.getElementById('galleryModalTitle');
       var bodyElem = document.getElementById('galleryModalBody');
 
-      titleElem.innerHTML = '<i class="bi bi-images text-primary me-2"></i> Galería — ' + media.title;
+      titleElem.innerHTML = '<i class="bi bi-images me-2"></i> Galería — ' + media.title;
 
       var allPhotos = Array.from(new Set(media.photos || []));
       var allVideos = Array.from(new Set(media.videos || []));
 
-      var modal = new bootstrap.Modal(document.getElementById('galleryModal'));
+      var modalElement = document.getElementById('galleryModal');
+      var card = trigger && trigger.closest('.portfolio-card');
+      var theme = card && Array.from(card.classList).find(function (name) { return name.startsWith('banner-'); });
+      if (modalElement.dataset.theme) modalElement.classList.remove(modalElement.dataset.theme);
+      modalElement.dataset.theme = theme || '';
+      if (theme) modalElement.classList.add(theme);
+
+      var modal = bootstrap.Modal.getOrCreateInstance(modalElement);
       modal.show();
 
       var hasPhotos = allPhotos.length > 0;
       var hasVideos = allVideos.length > 0;
+      var documents = media.documents || [];
+      var hasDocuments = documents.length > 0;
 
       var html = '';
 
-      if (hasPhotos || hasVideos) {
+      if (hasPhotos || hasVideos || hasDocuments) {
         html += '<div class="gallery-container">';
 
         // Si hay MÚLTIPLES videos (como Realidad Virtual), mostrar el Carrusel / Teatro interactivo
         if (allVideos.length > 1) {
           html += '<div class="video-carousel-showcase mb-4">';
           html += '<div class="d-flex align-items-center justify-content-between mb-3 px-1">';
-          html += '<h6 class="fw-bold text-dark mb-0 d-flex align-items-center"><i class="bi bi-film text-danger fs-5 me-2"></i> Demostraciones en Video (' + allVideos.length + ' escenas)</h6>';
-          html += '<span id="videoCounterTag" class="badge bg-primary rounded-pill px-3 py-2 fw-bold">Video 1 de ' + allVideos.length + '</span>';
+          html += '<h6 class="fw-bold text-dark mb-0 d-flex align-items-center"><i class="bi bi-film fs-5 me-2"></i> Demostraciones en Video (' + allVideos.length + ' escenas)</h6>';
+          html += '<span id="videoCounterTag" class="badge gallery-counter rounded-pill px-3 py-2 fw-bold">Video 1 de ' + allVideos.length + '</span>';
           html += '</div>';
 
           // Reproductor principal estilo Cine
-          html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden bg-black shadow-sm mb-3 border">';
+          html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden gallery-video-frame shadow-sm mb-3 border">';
           html += '<video id="mainTheaterVideo" controls preload="metadata" class="w-100 h-100">';
           html += '<source id="mainTheaterSource" src="' + allVideos[0] + '" type="video/mp4">';
           html += '</video>';
@@ -1715,10 +1962,10 @@
           // Carrusel Selector de Escenas / Videos
           html += '<div class="d-flex align-items-center gap-2 overflow-x-auto pb-2 px-1">';
           allVideos.forEach(function (vid, idx) {
-            var activeClass = idx === 0 ? 'btn-primary shadow' : 'btn-outline-secondary bg-white text-dark';
-            var fileName = vid.split('/').pop();
-            html += '<button type="button" class="btn btn-sm ' + activeClass + ' text-nowrap rounded-pill px-3 py-2 fw-bold video-nav-btn" onclick="switchTheaterVideo(\'' + vid + '\', ' + idx + ', ' + allVideos.length + ', this);">';
-            html += '<i class="bi bi-play-circle-fill text-danger me-1"></i> Escena ' + (idx + 1) + ' <span class="opacity-75 font-monospace small">(' + fileName + ')</span>';
+            var activeClass = idx === 0 ? ' active' : '';
+            var fileName = media.videoTitles ? media.videoTitles[idx] : vid.split('/').pop();
+            html += '<button type="button" class="btn btn-sm portfolio-action text-nowrap rounded-pill px-3 py-2 fw-bold video-nav-btn' + activeClass + '" aria-pressed="' + (idx === 0) + '" onclick="switchTheaterVideo(\'' + vid + '\', ' + idx + ', ' + allVideos.length + ', this);">';
+            html += '<i class="bi bi-play-circle-fill me-1"></i> Escena ' + (idx + 1) + ' <span class="opacity-75 font-monospace small">(' + fileName + ')</span>';
             html += '</button>';
           });
           html += '</div>';
@@ -1726,13 +1973,13 @@
         } else if (allVideos.length === 1) {
           // Tarjeta limpia para video único
           var vid = allVideos[0];
-          var fileName = vid.split('/').pop();
+          var fileName = media.videoTitles ? media.videoTitles[0] : vid.split('/').pop();
           html += '<div class="mb-4">';
           html += '<div class="d-flex align-items-center justify-content-between mb-2 px-1">';
-          html += '<h6 class="fw-bold mb-0 text-dark d-flex align-items-center"><i class="bi bi-film text-danger fs-5 me-2"></i> Demostración en Video</h6>';
+          html += '<h6 class="fw-bold mb-0 text-dark d-flex align-items-center"><i class="bi bi-film fs-5 me-2"></i> Demostración en Video</h6>';
           html += '<span class="text-muted font-monospace small">' + fileName + '</span>';
           html += '</div>';
-          html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden bg-black shadow-sm border">';
+          html += '<div class="ratio ratio-16x9 rounded-4 overflow-hidden gallery-video-frame shadow-sm border">';
           html += '<video controls preload="metadata" class="w-100 h-100">';
           html += '<source src="' + vid + '" type="video/mp4">';
           html += '</video>';
@@ -1746,6 +1993,14 @@
           html += '<div class="row g-3">';
           allPhotos.forEach(function (img) {
             html += '<div class="col-md-6"><a href="' + img + '" target="_blank"><img src="' + img + '" class="img-fluid rounded-3 shadow-sm border w-100" alt="Galería ' + media.title + '"></a></div>';
+          });
+          html += '</div>';
+        }
+
+        if (hasDocuments) {
+          html += '<div class="d-grid gap-2 mt-3">';
+          documents.forEach(function (doc) {
+            html += '<a href="' + doc.src + '" target="_blank" rel="noopener" class="btn portfolio-action"><i class="bi bi-file-earmark-pdf me-1"></i> ' + doc.title + '</a>';
           });
           html += '</div>';
         }

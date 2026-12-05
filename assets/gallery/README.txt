@@ -1,47 +1,30 @@
-========================================================================
-¡DETECCIÓN AUTOMÁTICA DE FOTOS Y VIDEOS ACTIVADA!
-========================================================================
+GALERÍAS DEL PORTAFOLIO
 
-¡Ya no necesitas tocar código! El sistema ahora detecta automáticamente
-tus imágenes y videos en las carpetas.
+Los archivos se registran explícitamente en projectMediaData, dentro de index.html.
+Para agregar contenido, copia el archivo a su carpeta y añade su ruta a photos,
+videos o documents. No hay detección automática de archivos.
+videoTitles permite poner nombres legibles a las demostraciones.
 
-------------------------------------------------------------------------
-¿CÓMO USARLO? (Súper Fácil)
-------------------------------------------------------------------------
+Proyectos existentes:
+- vr/: Diseño en Realidad Virtual & 3D
+- store-app/: Sistema de Gestión de Tiendas
+- pastillas/: Detección de Pastillas
+- nature-app/: NatureApp
+- recetario/: RecetarioApp
+- reportes-urbanos/: Reportes Urbanos
+- vetcare/: VetCare
 
-Solo guarda tus imágenes o videos en la carpeta del proyecto correspondiente
-usando nombres sencillos como:
+Proyectos incorporados desde nuevos.zip:
+- personajes-ar/: superheroe.mp4 (0001-0250.mp4) y dragon.mp4
+- templo-mr/: templo.mp4
+- unity-ar/: demo.mp4 (Unity.mp4)
+- ar-vfx/: composicion-final.mp4 (final.mp4), ar-vfx.mp4 (AR_VFX.mp4),
+  antes-despues.mp4 (antes y despues.mp4) y ar-vfx-comparativa.mp4 (AR_VFX_AyD.mp4)
+- animacion-3d/: animacion.mp4 (pelicula.mp4)
+- effect-house/: ocho videos de VideosFiltros, más filtros-final.pdf y
+  filtros-referencia.pdf. El catálogo final es el acceso principal;
+  ambos documentos originales están disponibles desde la galería.
 
-FOTOS DETECTADAS AUTOMÁTICAMENTE:
-- 1.jpg, 1.png, 1.webp
-- 2.jpg, 2.png, 2.webp
-- 3.jpg, 3.png
-- 4.jpg, 4.png
-- 5.jpg, 5.png
-- foto1.jpg, foto1.png, foto2.jpg, foto2.png
-- captura1.png, captura2.png
-- demo.jpg, demo.png
-
-VIDEOS DETECTADOS AUTOMÁTICAMENTE:
-- demo.mp4
-- video.mp4
-- recorrido.mp4
-- 1.mp4, 2.mp4
-
-------------------------------------------------------------------------
-CARPETAS DE CADA PROYECTO:
-------------------------------------------------------------------------
-1. VR & 3D:             assets/gallery/vr/
-2. Store App:           assets/gallery/store-app/
-3. Detección Pastillas: assets/gallery/pastillas/
-4. NatureApp:           assets/gallery/nature-app/
-5. RecetarioApp:        assets/gallery/recetario/
-6. Reportes Urbanos:    assets/gallery/reportes-urbanos/
-7. VetCare:             assets/gallery/vetcare/
-
-------------------------------------------------------------------------
-EJEMPLO PRÁCTICO:
-Si guardas "demo.mp4" o "1.jpg" en "assets/gallery/vr/", al hacer clic
-en el botón "Galería" del proyecto Realidad Virtual, el video o la foto
-aparecerá automáticamente en la pantalla sin modificar nada más.
-========================================================================
+Categorías: AR y realidad mixta para las experiencias aumentadas; VR & 3D
+para escenas y animaciones; Mobile Apps también incluye Unity AR y
+Cloud & IA también incluye la colección de filtros con IA.

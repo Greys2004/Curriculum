@@ -542,6 +542,37 @@ section {
 /*--------------------------------------------------------------
 # Resume
 --------------------------------------------------------------*/
+#resume {
+  --education-ink: #684906;
+  --education-accent: #936b19;
+  --education-tint: #fff9e9;
+  --education-badge: #f7ebc9;
+}
+
+#resume .section-title h2::after {
+  background: var(--education-accent) !important;
+}
+
+.education-card {
+  background-color: var(--education-tint);
+  border: 1px solid #e6d4a6;
+  border-inline-start: 5px solid var(--education-accent);
+}
+
+.education-program,
+.education-badge {
+  color: var(--education-ink);
+}
+
+.education-badge {
+  background-color: var(--education-badge);
+  border: 1px solid transparent;
+}
+
+.education-badge-highlight {
+  border-color: #cba754;
+}
+
 .resume .resume-title {
   font-size: 26px;
   font-weight: 700;
@@ -1397,6 +1428,29 @@ section {
   line-height: 1.4;
 }
 
+.portfolio-action {
+  --bs-btn-color: var(--project-ink, #254b77);
+  --bs-btn-bg: var(--project-tint, #edf4fe);
+  --bs-btn-border-color: color-mix(in srgb, var(--project-accent, #315d8c) 45%, white);
+  --bs-btn-hover-color: var(--bs-btn-color);
+  --bs-btn-hover-bg: color-mix(in srgb, var(--project-accent, #315d8c) 17%, white);
+  --bs-btn-hover-border-color: var(--project-accent, #315d8c);
+  --bs-btn-focus-shadow-rgb: 49, 93, 140;
+  --bs-btn-active-color: var(--bs-btn-color);
+  --bs-btn-active-bg: color-mix(in srgb, var(--project-accent, #315d8c) 25%, white);
+  --bs-btn-active-border-color: var(--project-accent, #315d8c);
+}
+
+#galleryModal .gallery-header,
+#galleryModal .gallery-video-frame {
+  background-color: var(--project-tint, #edf4fe);
+  color: var(--project-ink, #254b77);
+}
+
+#galleryModal .gallery-counter {
+  background-color: var(--project-ink, #254b77);
+}
+
 /* Restored Experience Section Styling */
 .experience-card {
   background: #ffffff;
@@ -1492,14 +1546,16 @@ section {
 --------------------------------------------------------------*/
 .portfolio-banner {
   height: 165px;
-  display: flex;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  background-color: var(--project-tint, #edf4fe);
+  color: var(--project-ink, #254b77);
   position: relative;
   overflow: hidden;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .portfolio-banner .banner-sidebar {
-  width: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1510,17 +1566,17 @@ section {
   letter-spacing: 2px;
   text-transform: uppercase;
   color: #ffffff;
+  background-color: var(--project-accent, #315d8c);
   padding: 10px 0;
   user-select: none;
 }
 
 .portfolio-banner .banner-main {
-  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: 20px 24px;
+  padding: 20px clamp(12px, 4%, 24px);
   position: relative;
 }
 
@@ -1532,6 +1588,7 @@ section {
   letter-spacing: -0.5px;
   text-transform: uppercase;
   margin-bottom: 4px;
+  overflow-wrap: anywhere;
 }
 
 .portfolio-banner .banner-main .banner-subtitle {
@@ -1559,110 +1616,86 @@ section {
 /* Palette Variations Inspired by Editorial Reference Image */
 /* 1. Django / Python - Terracotta & Blush */
 .banner-django {
-  background-color: #fceade;
-  color: #8c3b31;
-}
-.banner-django .banner-sidebar {
-  background-color: #c86355;
+  --project-tint: #fceade;
+  --project-ink: #8c3b31;
+  --project-accent: #c86355;
 }
 
 /* 2. MAUI / .NET - Soft Purple & Lavender */
 .banner-maui {
-  background-color: #f3ebf9;
-  color: #5b3082;
-}
-.banner-maui .banner-sidebar {
-  background-color: #8b5cf6;
+  --project-tint: #f3ebf9;
+  --project-ink: #5b3082;
+  --project-accent: #8b5cf6;
 }
 
 /* 3. Kotlin / Android - Sage & Mint Green */
 .banner-kotlin {
-  background-color: #eaf6f0;
-  color: #1e593e;
-}
-.banner-kotlin .banner-sidebar {
-  background-color: #2e8b57;
+  --project-tint: #eaf6f0;
+  --project-ink: #1e593e;
+  --project-accent: #2e8b57;
 }
 
 /* 4. HTML/CSS Web - Warm Sand & Amber */
 .banner-web {
-  background-color: #fef4e5;
-  color: #8d5309;
-}
-.banner-web .banner-sidebar {
-  background-color: #d97706;
+  --project-tint: #fef4e5;
+  --project-ink: #8d5309;
+  --project-accent: #d97706;
 }
 
 /* 5. Image Processing - Ice Blue & Slate */
 .banner-image-proc {
-  background-color: #e9f5fe;
-  color: #1e40af;
-}
-.banner-image-proc .banner-sidebar {
-  background-color: #2563eb;
+  --project-tint: #e9f5fe;
+  --project-ink: #1e40af;
+  --project-accent: #2563eb;
 }
 
 /* 6. Pill Detection - Teal & Soft Aqua */
 .banner-pill-det {
-  background-color: #e6f7f5;
-  color: #0f6259;
-}
-.banner-pill-det .banner-sidebar {
-  background-color: #0d9488;
+  --project-tint: #e6f7f5;
+  --project-ink: #0f6259;
+  --project-accent: #0d9488;
 }
 
 /* 7. RecetarioApp - Warm Rose & Blush */
 .banner-recetario {
-  background-color: #fdeef1;
-  color: #861936;
-}
-.banner-recetario .banner-sidebar {
-  background-color: #e11d48;
+  --project-tint: #fdeef1;
+  --project-ink: #861936;
+  --project-accent: #e11d48;
 }
 
 /* 8. Store App - Crisp Indigo & Periwinkle */
 .banner-store {
-  background-color: #eef2ff;
-  color: #312e81;
-}
-.banner-store .banner-sidebar {
-  background-color: #4f46e5;
+  --project-tint: #eef2ff;
+  --project-ink: #312e81;
+  --project-accent: #4f46e5;
 }
 
 /* 9. NatureApp - Soft Forest & Emerald */
 .banner-nature {
-  background-color: #ecfdf5;
-  color: #064e3b;
-}
-.banner-nature .banner-sidebar {
-  background-color: #059669;
+  --project-tint: #ecfdf5;
+  --project-ink: #064e3b;
+  --project-accent: #059669;
 }
 
 /* 10. VR & 3D Design - Electric Purple & Violet */
 .banner-vr {
-  background-color: #f5f3ff;
-  color: #5b21b6;
-}
-.banner-vr .banner-sidebar {
-  background-color: #7c3aed;
+  --project-tint: #f5f3ff;
+  --project-ink: #5b21b6;
+  --project-accent: #7c3aed;
 }
 
 /* 11. Reportes Urbanos - Warm Amber & Rust */
 .banner-urban {
-  background-color: #fff7ed;
-  color: #9a3412;
-}
-.banner-urban .banner-sidebar {
-  background-color: #ea580c;
+  --project-tint: #fff7ed;
+  --project-ink: #9a3412;
+  --project-accent: #ea580c;
 }
 
 /* 12. VetCare - Soft Mint & Emerald */
 .banner-vet {
-  background-color: #f0fdf4;
-  color: #166534;
-}
-.banner-vet .banner-sidebar {
-  background-color: #16a34a;
+  --project-tint: #f0fdf4;
+  --project-ink: #166534;
+  --project-accent: #16a34a;
 }
 
 /* Certifications Section Styling - Premium Redesign */
@@ -2721,12 +2754,41 @@ section + section {
 .section-bg {
   background-color: #f8fafc !important;
 }
+}
 
+/* AR, mixed reality and animation projects */
+.banner-characters {
+  --project-tint: #fff0f2;
+  --project-ink: #63152d;
+  --project-accent: #a1234d;
+}
 
+.banner-unity {
+  --project-tint: #ecf2ff;
+  --project-ink: #202f73;
+  --project-accent: #345ac5;
+}
 
+.banner-vfx {
+  --project-tint: #f5ebfa;
+  --project-ink: #4d205e;
+  --project-accent: #783c96;
+}
 
+.banner-temple {
+  --project-tint: #f1f5e5;
+  --project-ink: #3b471e;
+  --project-accent: #5d702a;
+}
 
+.banner-animation {
+  --project-tint: #fff0e7;
+  --project-ink: #762d0c;
+  --project-accent: #af491d;
+}
 
-
-
-
+.banner-effects {
+  --project-tint: #e7f7f3;
+  --project-ink: #084c48;
+  --project-accent: #12796d;
+}
